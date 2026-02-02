@@ -1,0 +1,65 @@
+<!doctype html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>💘</title>
+<style>
+body {
+  font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  background: #ffe6ee;
+  margin: 0;
+}
+#card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.15);
+  text-align: center;
+  position: relative;
+}
+button {
+  padding: 14px 22px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  margin: 8px;
+  cursor: pointer;
+}
+.y { background: #ff4d88; color: white; }
+.n { background: #eee; position: absolute; }
+</style>
+</head>
+
+<body>
+<div id="card">
+  <button class="y" onclick="reveal()">Tap here 💕</button>
+</div>
+
+<script>
+function reveal() {
+  card.innerHTML = `
+    <h2>Cindy Believe 💖</h2>
+    <p>Will you be my Valentine?</p>
+    <button class="y" onclick="yes()">Yes 🥰</button>
+    <button class="n" id="noBtn">No 🙈</button>
+  `;
+  const n = document.getElementById("noBtn");
+  n.onmouseover = () => {
+    n.style.left = Math.random() * 200 + "px";
+    n.style.top = Math.random() * 120 + "px";
+  };
+}
+
+function yes() {
+  card.innerHTML = `
+    <h2>🥹💘</h2>
+    <p>I knew you’d say yes<br>’cause you love me 💖</p>
+  `;
+}
+</script>
+</body>
+</html>
